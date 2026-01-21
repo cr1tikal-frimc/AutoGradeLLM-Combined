@@ -1,0 +1,37 @@
+[
+  {
+    "student_id":"none",
+    "response":"Let Q and I be the sets of rational and irrational numbers respectively. \u00a0We want to prove that if x \u2208 Q and y \u2208 I, then x + y \u2208 I.      Proof by contradiction:      Assume the opposite: that x + y \u2208 Q.      Since x \u2208 Q, x can be expressed as a\/b, where a and b are integers and b \u2260 0.      Since x + y \u2208 Q, x + y can also be expressed as c\/d, where c and d are integers and d \u2260 0.      Therefore, we have:      a\/b + y = c\/d      Solving for y:      y = c\/d - a\/b = (bc - ad) \/ bd      Since a, b, c, and d are integers, (bc - ad) and bd are also integers (provided bd \u2260 0). \u00a0Thus, y is expressed as a ratio of two integers, meaning y \u2208 Q.      However, this contradicts our initial statement that y \u2208 I. \u00a0Therefore, our assumption that x + y \u2208 Q must be false.      Hence, if x \u2208 Q and y \u2208 I, then x + y \u2208 I.      Answer: x + y \u2208 I",
+    "grade":8
+  },
+  {
+    "student_id":"none",
+    "response":"PROOF BY CONTRADICTION      We assume, for contradiction, that\u00a0v is rational. That is, we assume:      v\\in Q      By the definition of v, we have:      v=t+ u      \u00a0      Since we assumed\u00a0v is rational and we are given that t\u00a0is rational, we can rearrange this equation as:      u=v\u2212t = v - t      Since v and t are both rational numbers, and the difference of two rational numbers is always rational, it follows that u\u00a0must also be rational. That is,      u\\in Q      CONTRADICTION:      This contradicts our initial assumption that u \\in Q\u2032\u00a0(i.e., u\u00a0is irrational). Since our assumption that v\u00a0is rational leads to a contradiction, our assumption must be false. Therefore, v\u00a0must be irrational, meaning:      v\\in Q\u2032      CONCLUSION:      Thus, we have proven that if t\\in Q\u00a0and u\\in Q\u2032\u00a0then v= t + u is necessarily irrational. Hence, the given statement is TRUE.",
+    "grade":0
+  },
+  {
+    "student_id":"none",
+    "response":"That is, assume:      r + x = q      where\u00c2\u00a0 q\u00c2\u00a0 is a rational number      x = q - r      Since\u00c2\u00a0 q\u00c2\u00a0 and\u00c2\u00a0 r\u00c2\u00a0 are both rational (because \\mathbb{Q} is closed under subtraction), their difference\u00c2\u00a0 q - r\u00c2\u00a0 is also rational.      We assumed\u00c2\u00a0 x\u00c2\u00a0 is irrational, but we just showed\u00c2\u00a0 x\u00c2\u00a0 is rational.      \u00e2\u20ac\u00a2 This contradicts the definition of an irrational number.      Our assumption that\u00c2\u00a0 r + x\u00c2\u00a0 is rational must be false.      \u00e2\u20ac\u00a2 Therefore, the sum of a rational and an irrational number must be irrational.",
+    "grade":0
+  },
+  {
+    "student_id":"none",
+    "response":"\u00a0      \t* t\u2208Qt \\in \\mathbb{Q}t\u2208Q (ttt is a rational number).   \t* u\u2208Q\u2032u \\in \\mathbb{Q}'u\u2208Q\u2032 ( uuu is an irrational number).   \t* Defining v=t+uv = t + uv=t+u      PROVING\u00a0      v\u2208Q\u2032v \\in \\mathbb{Q}'v\u2208Q\u2032 ( vvv is irrational).      PROVE BY CONTRACTION      \t*   Suppose vvv is rational:   v\u2208Qv \\in \\mathbb{Q}v\u2208Q   By definition, rational numbers can be written as the quotient of two integers, so we assume   v=ab,where\u00a0a,b\u2208Z,b\u22600.v = \\frac{a}{b}, \\quad \\text{where } a, b \\in \\mathbb{Z}, b \\neq 0.v=ba\u200b,where\u00a0a,b\u2208Z,b\ue020=0.   \t*   Since v=t+uv = t + uv=t+u, we can rearrange it as:   u=v\u2212tu = v - tu=v\u2212t   \t*   Given that ttt is rational, let t=cdt = \\frac{c}{d}t=dc\u200b where c,d\u2208Z,d\u22600c, d \\in \\mathbb{Z}, d \\neq 0c,d\u2208Z,d\ue020=0.   Then, substituting for vvv, we get:   u=ab\u2212cdu = \\frac{a}{b} - \\frac{c}{d}u=ba\u200b\u2212dc\u200b   \t*   Expressing both terms with a common denominator:   u=ad\u2212bcbdu = \\frac{a d - b c}{b d}u=bdad\u2212bc\u200b   Since a,b,c,da, b, c, da,b,c,d are integers and integers are closed under addition and multiplication,   ad\u2212bcbd\u2208Q.\\frac{a d - b c}{b d} \\in \\mathbb{Q}.bdad\u2212bc\u200b\u2208Q.   This implies that uuu is rational, which contradicts our assumption that uuu is irrational.      \t*   Since our assumption that vvv is rational led to a contradiction, our original assumption must be false.   \u2234v\\therefore v \u2234v must be irrational      CONCLUTION      t\u2208Q,u\u2208Q\u2032\u2005\u200a\u27f9\u2005\u200av=t+u\u2208Q\u2032t \\in \\mathbb{Q}, \\quad u \\in \\mathbb{Q}' \\quad \\implies \\quad v = t + u \\in \\mathbb{Q}'t\u2208Q,u\u2208Q\u2032\u27f9v=t+u\u2208Q\u2032      Thus, we have proven that the sum of a rational number and an irrational number is always irrational.   Q.E.D.\\boxed{\\text{Q.E.D.}}Q.E.D.\u200b",
+    "grade":0
+  },
+  {
+    "student_id":"none",
+    "response":"Let assume L\\inQUQ and a Vt+U we need to show that w\\inQ.      First let consider the case where L\\inQ in this case L is a rational number which means it can be represented as a fraction a\/b where a and b are integers and back\/neg 0\u00a0      Now let consider the expression act+u,since L\\inQ we can substitute L for a in the expression,resulting in LVt+u since L is a rational number ,LVt+u is also rational,therefore w is rational number which means it cannot be expressed as a\/b where a and be are integers b a\\neg b 0      Again let consider the expression act+u since L\\in Q we can substitute L for a in the expression resulting in LVt+u      Since L is an irrational number ,LVt+u is also an irrational number therefore w is an irrational number in this case w is either a rational number or an irrational therefore w\\inQUQ'",
+    "grade":10
+  },
+  {
+    "student_id":"none",
+    "response":"Assume that [ x + y ] is rational. That is, [ x + y \\in \\mathbb{Q} ].      Since [ x ] is rational and [ x + y ] is assumed to be rational, we can express [ y ] as:      \u00a0\u00a0 [ \u00a0\u00a0 y = (x + y) - x \u00a0\u00a0 ]      \u00a0\u00a0 Both [ x + y ] and [ x ] are rational, and the difference of two rational numbers is also rational. Therefore, [ y ] must be rational.      This contradicts the given that [ y ] is irrational. Hence, our initial assumption that [ x + y ] is rational must be false.      Therefore, [ x + y ] must be irrational.      The statement is proven to be true. If [ x ] is a rational number and [ y ] is an irrational number, then [ x + y ] is irrational. This is because assuming [ x + y ] is rational leads to a contradiction, implying that [ x + y ] must be irrational. The statement is proven to be true. If [ x ] is a rational number and [ y ] is an irrational number, then [ x + y ] is irrational. This is because assuming [ x + y ] is rational leads to a contradiction, implying that [ x + y ] must be irrational.",
+    "grade":9
+  },
+  {
+    "student_id":"none",
+    "response":"We assume, for contradiction, that v is rational:      \\neg(v \\in Q\u00b4)\u00a0 which means v \\in Q      Since v = t + u = t\u00a0, we can rewrite u\u00a0as:      u = v - t      since v \\in Q and t \\in Q and since the variables are closed under subtraction, we conclude that\u00a0 v - t \\in Q      but u \\in Q\u00b4 which is rational      \\therefore this contradicts the u bieng Q      Since our assumption that\u00a0v is rational leads to a contradiction, our assumption must be false      \\therefore v \\in Q\u00b4      \u00a0",
+    "grade":10
+  }
+]

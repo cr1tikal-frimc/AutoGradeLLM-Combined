@@ -1,0 +1,74 @@
+[
+  {
+    "Question ID":"Q004",
+    "Question Prompt":"Find the general solution of the first order equation below using the method of characteristics and its geometric interprepations:   [ \\frac {\\partial u}{\\partial t} + xt^2\\frac {\\partial u}{\\partial x} = 0 ]   Provide your A DETAILED answer in the box below.   HINT: Present all mathematical expressions clearly using any TeX command or those specified commands below. \\sin (a) for [\\sin (a)]; \\cos (a) for [\\cos (a)];\\tan (a) for [\\tan (a)]; a**b for [a^b]; \\partial u for [\\partial u], a\/b for [ \\frac {a}{b}]; a_x for [a_x]; \\vec{x} for the vector [\\vec {x}]; \\langle a,b\\rangle for [\\langle a, b\\rangle ]; \\int f(s) ds for [\\int f(s) ds].",
+    "Student ID":"none",
+    "Student Answer":"utx+t**2u_x=0      t-x=0      u(x,y)=f(bx-ay)      u_t\/1 = u_x\/1      u(x,y) =\u00a0",
+    "Correct Solution":"",
+    "Human grade":null,
+    "response_type":"Long Response"
+  },
+  {
+    "Question ID":"Q004",
+    "Question Prompt":"Find the general solution of the first order equation below using the method of characteristics and its geometric interprepations:   [ \\frac {\\partial u}{\\partial t} + xt^2\\frac {\\partial u}{\\partial x} = 0 ]   Provide your A DETAILED answer in the box below.   HINT: Present all mathematical expressions clearly using any TeX command or those specified commands below. \\sin (a) for [\\sin (a)]; \\cos (a) for [\\cos (a)];\\tan (a) for [\\tan (a)]; a**b for [a^b]; \\partial u for [\\partial u], a\/b for [ \\frac {a}{b}]; a_x for [a_x]; \\vec{x} for the vector [\\vec {x}]; \\langle a,b\\rangle for [\\langle a, b\\rangle ]; \\int f(s) ds for [\\int f(s) ds].",
+    "Student ID":"none",
+    "Student Answer":"f (bx - ay) = c is the characteristic equation of the PDE\u00a0      The above PDE can be written as U_t + (xt**2)U_x = 0      where a= 1 b= 1 , ",
+    "Correct Solution":"",
+    "Human grade":null,
+    "response_type":"Long Response"
+  },
+  {
+    "Question ID":"Q004",
+    "Question Prompt":"Find the general solution of the first order equation below using the method of characteristics and its geometric interprepations:   [ \\frac {\\partial u}{\\partial t} + xt^2\\frac {\\partial u}{\\partial x} = 0 ]   Provide your A DETAILED answer in the box below.   HINT: Present all mathematical expressions clearly using any TeX command or those specified commands below. \\sin (a) for [\\sin (a)]; \\cos (a) for [\\cos (a)];\\tan (a) for [\\tan (a)]; a**b for [a^b]; \\partial u for [\\partial u], a\/b for [ \\frac {a}{b}]; a_x for [a_x]; \\vec{x} for the vector [\\vec {x}]; \\langle a,b\\rangle for [\\langle a, b\\rangle ]; \\int f(s) ds for [\\int f(s) ds].",
+    "Student ID":"none",
+    "Student Answer":"u \\ textunderscore t = \\ x (t**2) (u) (x)      \\partial t \/ \\partial x = \\ x ( t**2)      \\int dt =\\int x (t**2) dx      t = ( x**2) (T**2) \\ textunderscore 2 + C      \\ 2 (Y) = x**2 + t**2 +C      C = \\ x**2\u00a0 \u00a0( t**2) - \\ 2 (t)",
+    "Correct Solution":"",
+    "Human grade":null,
+    "response_type":"Long Response"
+  },
+  {
+    "Question ID":"Q004",
+    "Question Prompt":"Find the general solution of the first order equation below using the method of characteristics and its geometric interprepations:   [ \\frac {\\partial u}{\\partial t} + xt^2\\frac {\\partial u}{\\partial x} = 0 ]   Provide your A DETAILED answer in the box below.   HINT: Present all mathematical expressions clearly using any TeX command or those specified commands below. \\sin (a) for [\\sin (a)]; \\cos (a) for [\\cos (a)];\\tan (a) for [\\tan (a)]; a**b for [a^b]; \\partial u for [\\partial u], a\/b for [ \\frac {a}{b}]; a_x for [a_x]; \\vec{x} for the vector [\\vec {x}]; \\langle a,b\\rangle for [\\langle a, b\\rangle ]; \\int f(s) ds for [\\int f(s) ds].",
+    "Student ID":"none",
+    "Student Answer":"\\partial u\/\\partial t= xt**2\\partial u\/\\partial x=0      a=xt**2, b=1      dt\/dx= b\/a      dt\/dx= 1\/xt**2      dt xt**2=1dx      dt t**2=1\/xdx      \\int t**2dt= \\int 1\/xdx      t**3\/3=lnx+c      t**3=3lnx+c      c=t**3-3lnx      U(x,t)=F(t**3-3lnx)",
+    "Correct Solution":"",
+    "Human grade":null,
+    "response_type":"Long Response"
+  },
+  {
+    "Question ID":"Q004",
+    "Question Prompt":"Find the general solution of the first order equation below using the method of characteristics and its geometric interprepations:   [ \\frac {\\partial u}{\\partial t} + xt^2\\frac {\\partial u}{\\partial x} = 0 ]   Provide your A DETAILED answer in the box below.   HINT: Present all mathematical expressions clearly using any TeX command or those specified commands below. \\sin (a) for [\\sin (a)]; \\cos (a) for [\\cos (a)];\\tan (a) for [\\tan (a)]; a**b for [a^b]; \\partial u for [\\partial u], a\/b for [ \\frac {a}{b}]; a_x for [a_x]; \\vec{x} for the vector [\\vec {x}]; \\langle a,b\\rangle for [\\langle a, b\\rangle ]; \\int f(s) ds for [\\int f(s) ds].",
+    "Student ID":"none",
+    "Student Answer":"u_t + x{t**2}u_x = 0      \\frac{dx}{dt} = x{t**2}      \\int 1\/x dx = \\int {t**2} dt      \\ln (x) = \\frac{t**3}{3} + c      x = c e**\\frac{t**3}{3}      c =x e**\\frac{-t**3}{3}\u00a0",
+    "Correct Solution":"",
+    "Human grade":null,
+    "response_type":"Long Response"
+  },
+  {
+    "Question ID":"Q004",
+    "Question Prompt":"Find the general solution of the first order equation below using the method of characteristics and its geometric interprepations:   [ \\frac {\\partial u}{\\partial t} + xt^2\\frac {\\partial u}{\\partial x} = 0 ]   Provide your A DETAILED answer in the box below.   HINT: Present all mathematical expressions clearly using any TeX command or those specified commands below. \\sin (a) for [\\sin (a)]; \\cos (a) for [\\cos (a)];\\tan (a) for [\\tan (a)]; a**b for [a^b]; \\partial u for [\\partial u], a\/b for [ \\frac {a}{b}]; a_x for [a_x]; \\vec{x} for the vector [\\vec {x}]; \\langle a,b\\rangle for [\\langle a, b\\rangle ]; \\int f(s) ds for [\\int f(s) ds].",
+    "Student ID":"none",
+    "Student Answer":"a= x**t^2, t =1      \\partial t\/\\partial x = t\/a      \\partial t\/partial x = 1\/x*t**2      x*t**2\/x \\partial t = 1\/x \\partial x      \\int f(t)dt = \\intf(x)dx      in(x) - t**3\/3 = C",
+    "Correct Solution":"",
+    "Human grade":null,
+    "response_type":"Long Response"
+  },
+  {
+    "Question ID":"Q004",
+    "Question Prompt":"Find the general solution of the first order equation below using the method of characteristics and its geometric interprepations:   [ \\frac {\\partial u}{\\partial t} + xt^2\\frac {\\partial u}{\\partial x} = 0 ]   Provide your A DETAILED answer in the box below.   HINT: Present all mathematical expressions clearly using any TeX command or those specified commands below. \\sin (a) for [\\sin (a)]; \\cos (a) for [\\cos (a)];\\tan (a) for [\\tan (a)]; a**b for [a^b]; \\partial u for [\\partial u], a\/b for [ \\frac {a}{b}]; a_x for [a_x]; \\vec{x} for the vector [\\vec {x}]; \\langle a,b\\rangle for [\\langle a, b\\rangle ]; \\int f(s) ds for [\\int f(s) ds].",
+    "Student ID":"none",
+    "Student Answer":"u(x, t ) = \\partial u on \\partial t\u00a0      The characteristic equation is given by f (bx - ay ) , where a =1 and b =0      the equation becomes (2x -0). Drawing the graph, you move 2 points on the x -axis both top and down, then you drawn your triangle through the point on x and y -axis. a\/b= tan(a) ,a\/b =sin(a). then, find \\vec{x} ,\\int f(s) ds",
+    "Correct Solution":"",
+    "Human grade":null,
+    "response_type":"Long Response"
+  },
+  {
+    "Question ID":"Q004",
+    "Question Prompt":"Find the general solution of the first order equation below using the method of characteristics and its geometric interprepations:   [ \\frac {\\partial u}{\\partial t} + xt^2\\frac {\\partial u}{\\partial x} = 0 ]   Provide your A DETAILED answer in the box below.   HINT: Present all mathematical expressions clearly using any TeX command or those specified commands below. \\sin (a) for [\\sin (a)]; \\cos (a) for [\\cos (a)];\\tan (a) for [\\tan (a)]; a**b for [a^b]; \\partial u for [\\partial u], a\/b for [ \\frac {a}{b}]; a_x for [a_x]; \\vec{x} for the vector [\\vec {x}]; \\langle a,b\\rangle for [\\langle a, b\\rangle ]; \\int f(s) ds for [\\int f(s) ds].",
+    "Student ID":"none",
+    "Student Answer":"(\\partial u)\/ (\\partial t) + (xt**2) (\\partial u) \/ (\\partial x) = 0      u(\\langle x,t\\rangle) = ut + (xt**2) (\\partial u) \/ (\\partial x)      u(\\langle x,t\\rangle) = ut + 2xt.",
+    "Correct Solution":"",
+    "Human grade":null,
+    "response_type":"Long Response"
+  }
+]

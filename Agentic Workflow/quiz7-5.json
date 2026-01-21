@@ -1,0 +1,57 @@
+[
+  {
+    "student_id":"none",
+    "response":"An even integer can be expressed as x=2k ,where k is an integer. This is because even numbers are multiples of 2.      Substitute x in the expression: substitute x=2k into the expression 5x - 3:      5x - 3=5(2k) - 3=10k - 3      Express the result in terms of 2: 10k- 3=2(5k - 1) - 1      Since 10k - 3 can be expressed as 2m- 1 where m=5k-1, it fits the definition of an odd integer.      \\therefore 5x - 3 is an odd integer when x is given.",
+    "grade":10
+  },
+  {
+    "student_id":"none",
+    "response":"It is odd      if x is an even integer, then x = 2k for some integer k      Substitute x = 2k into the expression 5x-3\u00a0      5x-3 =5(2k) -3 which is equal to 10k-3      10k-3 can be written in the form 2m + 1, where m is an integer      Rewriting the expression 10k-3= 10k -4+1      10k -3 = 2(5k-2) + 1      Let m = 5k-2, which is an integer      Substitute m into the expression 2(5k -2) +1 = 2m =1      \\therefore 5x-3 = 2m +1 \\implies 5x-3 is odd",
+    "grade":10
+  },
+  {
+    "student_id":"none",
+    "response":"If x is even , x can be represented as 2k where k is an integer.      5(2k) - 3 = 10k -3 , it can be rewritten as 10k -4 + 1 = 2(5k-2)+1      2(5k + 1) is an even integer since 5k+1 is an integer(k is an integer)      Adding 1 to an even integer results in an odd integer hence, 2(5k -2 ) + 1 is odd.",
+    "grade":9
+  },
+  {
+    "student_id":"none",
+    "response":"To proof that if _X _is an even integer,then _5X-3\u00a0_is an odd integer      Step 1      \u00a0An even integer, then _5X-3 is_ an odd integer, follow these steps:      By definition, an even integer can be written as: _x=2k   _for some integer\u00a0K      Step 2: Substitute into 5x-3   Substitutions X=2K into 5X-3      5X-3=5(2K)-3 =10K-3      Step 3: Analyze Parity   An integer is odd if it can be expressed as 2_M+_1for some integer _M_ . We rewrite 10K-3as:   Since2(5K) is clearly even, subtracting 3from an even number results in an odd number.   Conclusion      Since 10K-3 is of the form 2_M_+1, it is odd. Thus, we have proven that if _X_ is even,then 5_X_-3 is odd.",
+    "grade":10
+  },
+  {
+    "student_id":"none",
+    "response":"If x is an even integer it can be represented as 2k:      x=2k; where k is an integer.      Since x is an integer we substitute 2k into 5x-3.      5x-3=5(2k-3)      10k-3      It can also be written as 2(5k-1)+1.      2(5k-1) is because it is a multiple of 2, adding 1 to an even integer result in an odd number.      Therefore if x is an integer(x= 2k) and 5x = 3 which is 2(5k-1)+1 is an odd integer.",
+    "grade":10
+  },
+  {
+    "student_id":"none",
+    "response":"Proving that x \\rightarrow 5x-3\u00a0      Take x=2k, where k \\in Z      5x-3=5(2k)-3      10k-3      Z(Odd) if 2m + 1      10k-3=2(5k-2)+1      Since 5k-2 \\in Z\u00a0      10k-3 is odd      \\therefore 5x-3 is odd when x is even,hence the proof is complete",
+    "grade":10
+  },
+  {
+    "student_id":"none",
+    "response":"Since X is an even integer, we can express it as: X=2k      For some integer k.      Substituting X=2k\u00a0 into 5x-3:      10k-3      3.subtracting 3 from an even number results in an odd number.      Since 10k-3 is odd.      Conclusion: 5x-3 is an odd integer.",
+    "grade":10
+  },
+  {
+    "student_id":"none",
+    "response":"An even integer is one that can be written as x=2k      where is an integer.      Substitute x=2k into the 5x-3 which gives      5(2k)-3      =10k-3 which is odd      This is because 10 is a multiple of 2 and subtraction of 3 gives an odd integer      This is the proof that if x is an even integer, 5x-3 is an odd integer.",
+    "grade":10
+  },
+  {
+    "student_id":"none",
+    "response":"-",
+    "grade":0
+  },
+  {
+    "student_id":"none",
+    "response":"Given that x is an even integer, we have shown that 5x \u2014 3 is an odd integer. This is because we were able to express 5x - 3 in the form 2m + 1, where m is an integer, which is the definition of an odd",
+    "grade":6
+  },
+  {
+    "student_id":"none",
+    "response":"Proving using contradiction\u00a0      negation of the proposition:      \\neg of if x is an odd integer \\in Z \\rightarrow 9x + 5 is even =      x is odd lin Z and 9x + 5 is odd      \u00a0proving the contradiction:      if x is odd, x = 2a + 1, where a is an integer      9x + 5 = 9(2a + 1) + 5 = 18a + 9 + 5 = 18a + 14      9x + 5 = 2(9a + 7) , where (9a + 7) is an integer      \\therefore (9x + 5) = even which contradicts our      assumption\u00a0      conclusion:      \\therefore it must be the case that\u00a0      x is odd",
+    "grade":10
+  }
+]

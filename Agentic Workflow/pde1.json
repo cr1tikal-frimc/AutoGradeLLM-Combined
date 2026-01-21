@@ -1,0 +1,56 @@
+[
+  {
+    "Question ID":"Q001",
+    "Question Prompt":"Find the general solution of the first order equation below using the method of characteristics and its geometric interprepations:   [ \\frac {\\partial u}{\\partial x} + \\sin x\\frac {\\partial u}{\\partial y} = 0 ]   Provide your A DETAILED answer in the box below.   HINT: Present all mathematical expressions clearly using any TeX command or those specified commands below. \\sin (a) for [\\sin (a)]; \\cos (a) for [\\cos (a)];\\tan (a) for [\\tan (a)]; a**b for [a^b]; \\partial u for [\\partial u], a\/b for [ \\frac {a}{b}]; a_x for [a_x]; \\vec{x} for the vector [\\vec {x}]; \\langle a,b\\rangle for [\\langle a, b\\rangle ]; \\int f(s) ds for [\\int f(s) ds].",
+    "Student ID":"none",
+    "Student Answer":"\\partial u\/\\partial x +\\sin (x) \\partial u\/\\partial y=0      a_x +\\sin (x) a_y=0      x,y\\rangle =x-y\\rangle -x_\\cos (x-y)",
+    "Correct Solution":"",
+    "Human grade":null,
+    "response_type":"Long Response"
+  },
+  {
+    "Question ID":"Q001",
+    "Question Prompt":"Find the general solution of the first order equation below using the method of characteristics and its geometric interprepations:   [ \\frac {\\partial u}{\\partial x} + \\sin x\\frac {\\partial u}{\\partial y} = 0 ]   Provide your A DETAILED answer in the box below.   HINT: Present all mathematical expressions clearly using any TeX command or those specified commands below. \\sin (a) for [\\sin (a)]; \\cos (a) for [\\cos (a)];\\tan (a) for [\\tan (a)]; a**b for [a^b]; \\partial u for [\\partial u], a\/b for [ \\frac {a}{b}]; a_x for [a_x]; \\vec{x} for the vector [\\vec {x}]; \\langle a,b\\rangle for [\\langle a, b\\rangle ]; \\int f(s) ds for [\\int f(s) ds].",
+    "Student ID":"none",
+    "Student Answer":"dx*\\sin (x)*\\partial u\/\\partial y = -\\partial u\/\\partial x\/ *partial x      \\partial x * \\sin (x)*\\partial u\\partial y = -\\partial u      \\int \\partial (x)*\\sin (x)\\partial u = -\\partial u + c(y)      \\cos (x)* u = y + c(y)      \\cos (x)* u\/\\cos (x) = y\/\\cos (x) + cos (x)\/\\cos (x) + c(y)      U = Y\/\\COS (X) + 1 + C(Y)      Therefore the general solution for the first order equation below using the method characteristics and its geomtric interpretations is u = y\/\\cos (x) + 1 + c(y).",
+    "Correct Solution":"",
+    "Human grade":null,
+    "response_type":"Long Response"
+  },
+  {
+    "Question ID":"Q001",
+    "Question Prompt":"Find the general solution of the first order equation below using the method of characteristics and its geometric interprepations:   [ \\frac {\\partial u}{\\partial x} + \\sin x\\frac {\\partial u}{\\partial y} = 0 ]   Provide your A DETAILED answer in the box below.   HINT: Present all mathematical expressions clearly using any TeX command or those specified commands below. \\sin (a) for [\\sin (a)]; \\cos (a) for [\\cos (a)];\\tan (a) for [\\tan (a)]; a**b for [a^b]; \\partial u for [\\partial u], a\/b for [ \\frac {a}{b}]; a_x for [a_x]; \\vec{x} for the vector [\\vec {x}]; \\langle a,b\\rangle for [\\langle a, b\\rangle ]; \\int f(s) ds for [\\int f(s) ds].",
+    "Student ID":"none",
+    "Student Answer":"Since the PDE has a constant co-effiecent of u_y [\\sin (x)],we differentiate the co-effiecent of u_y ((d_y)\/(d_x) =\\sin (x)) and integrate both sides.      After integrating, y=\\-cos (x)+c, and c=y+ \\-cos (x)      Therefore the general of the equation is u(x,y) = F(y+ \\-cos (x)).",
+    "Correct Solution":"",
+    "Human grade":null,
+    "response_type":"Long Response"
+  },
+  {
+    "Question ID":"Q001",
+    "Question Prompt":"Find the general solution of the first order equation below using the method of characteristics and its geometric interprepations:   [ \\frac {\\partial u}{\\partial x} + \\sin x\\frac {\\partial u}{\\partial y} = 0 ]   Provide your A DETAILED answer in the box below.   HINT: Present all mathematical expressions clearly using any TeX command or those specified commands below. \\sin (a) for [\\sin (a)]; \\cos (a) for [\\cos (a)];\\tan (a) for [\\tan (a)]; a**b for [a^b]; \\partial u for [\\partial u], a\/b for [ \\frac {a}{b}]; a_x for [a_x]; \\vec{x} for the vector [\\vec {x}]; \\langle a,b\\rangle for [\\langle a, b\\rangle ]; \\int f(s) ds for [\\int f(s) ds].",
+    "Student ID":"none",
+    "Student Answer":"directional vector is given by ;      \\vec{x}=      finding for the characteristic curve slope;      dy\/dx = \\sin (a) \/1      dy = \\sin (a) dx      \\ int f( s )\u00a0 ds y = \u00a0\\ int f(s)\u00a0 ds \\sin (a)      y = -\\cos (a) + C      The characteristic curve is given by\u00a0 : y = -\\cos (a) + C      y = -\\cos (a) + f ( x,y)      The general solution of the\u00a0 equation is u (x,y ) = f ( cos (a) - y )      The geometric nature of the equation is in the form of a sonisudial wave which maximum point is 1 and minimum is -1 .",
+    "Correct Solution":"",
+    "Human grade":null,
+    "response_type":"Long Response"
+  },
+  {
+    "Question ID":"Q001",
+    "Question Prompt":"Find the general solution of the first order equation below using the method of characteristics and its geometric interprepations:   [ \\frac {\\partial u}{\\partial x} + \\sin x\\frac {\\partial u}{\\partial y} = 0 ]   Provide your A DETAILED answer in the box below.   HINT: Present all mathematical expressions clearly using any TeX command or those specified commands below. \\sin (a) for [\\sin (a)]; \\cos (a) for [\\cos (a)];\\tan (a) for [\\tan (a)]; a**b for [a^b]; \\partial u for [\\partial u], a\/b for [ \\frac {a}{b}]; a_x for [a_x]; \\vec{x} for the vector [\\vec {x}]; \\langle a,b\\rangle for [\\langle a, b\\rangle ]; \\int f(s) ds for [\\int f(s) ds].",
+    "Student ID":"none",
+    "Student Answer":"dx\/1 = dy\/sin x = du\/0\u00a0 \u00a0 \u00a0 \u00a0 \u00a0      dy\/sin x = dx\/1      dy = sin x dx      y = - cos x + C1      y = + cos x = C 1      du = 0      u = C2      u is constant along the characteristics curve we express u in terms of y + cos x      where f ia an arbitrary constant\u00a0      therefore u = f (y + cos x)",
+    "Correct Solution":"",
+    "Human grade":null,
+    "response_type":"Long Response"
+  },
+  {
+    "Question ID":"Q001",
+    "Question Prompt":"Find the general solution of the first order equation below using the method of characteristics and its geometric interprepations:   [ \\frac {\\partial u}{\\partial x} + \\sin x\\frac {\\partial u}{\\partial y} = 0 ]   Provide your A DETAILED answer in the box below.   HINT: Present all mathematical expressions clearly using any TeX command or those specified commands below. \\sin (a) for [\\sin (a)]; \\cos (a) for [\\cos (a)];\\tan (a) for [\\tan (a)]; a**b for [a^b]; \\partial u for [\\partial u], a\/b for [ \\frac {a}{b}]; a_x for [a_x]; \\vec{x} for the vector [\\vec {x}]; \\langle a,b\\rangle for [\\langle a, b\\rangle ]; \\int f(s) ds for [\\int f(s) ds].",
+    "Student ID":"none",
+    "Student Answer":"In solving this first order equation, separation of variables has to been done, which gives rise to the equation; 1\/\\sin(x)a_x +a_y =0.      The arbitrary vector of the equation \\langle a,b\\langle then becomes \\langle 1\/\\sin (x),1\\langle      moving 1\/\\sin(x)a_to the right side of the right of the equation and integrating both sides with respect to y and x .",
+    "Correct Solution":"",
+    "Human grade":null,
+    "response_type":"Long Response"
+  }
+]

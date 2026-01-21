@@ -1,0 +1,42 @@
+[
+  {
+    "student_id":"none",
+    "response":"Let x be an odd integer.      By definition of an odd,      x=2k+1, for some k      Now, the expression 9x+5:      9x+5=9(2k+1) +5\u00a0      =18k+9+5]      =18k+14      =2(9k+7) ]      Since 9k+7 is an integer,l concludes that 9x+7 is divisible by 2, meaning it is even      \\ therefore 9x+5 is even.",
+    "grade":10
+  },
+  {
+    "student_id":"none",
+    "response":"to prove that if x is an odd integer , then 9x+5 is even, we can use mathematical induction.\u00a0      lets consider the base case where x=1 . with this , 9x+5=9(1)+5=14, which is an even.      now lets say the statement is true for odd integer k, that's 9k+5 is even.      now we show the statement for k+2 whether is true. that's 9(k+2)+5 is even.      using induction\u00a0 we have 9k+5=2m where m is an integer.      substituting this into\u00a0 the equation we have 9k+23=9(2n+1)+5=18n+9+5=18n+14.      then 18n+14can be written as such 2(9n+7) which is an even number.      9k+5 is even, then 9(k+2)+5 is also even.\u00a0      by the principle of mathematical induction we can come to a conclusion that x is an odd\u00a0 integer where9x+5 is even.\u00a0",
+    "grade":8
+  },
+  {
+    "student_id":"none",
+    "response":"1. Let\u2019s take it that x is an odd integer. This means we can write x in the form x = 2k + 1, where k is an integer.      2. Lets put the expression for x into the expression 9x + 5. \u00a0This gives us: 9(2k + 1) + 5      3. Expanding the expression, we get: 18k + 9 + 5 = 18k + 14      4. Factor out a 2. \u00a0We can rewrite the expression as: 2(9k + 7)      5. We can see that 9k + 7 is an integer. Since k is an integer, 9k + 7 is also an integer.      6. Therefore we say that 9x + 5 is even. Because 9x + 5 can be written as 2 times an integer (9k + 7), it is even",
+    "grade":10
+  },
+  {
+    "student_id":"none",
+    "response":"1.\\forall x \\in Z, if x is odd, then x= 2k + 1 for some k \\in Z      2. 9x+5=9(2k+1)+5      =18k+9+5      =18k+14      3. 18k+14=2(9k+7)      Final answer      \\forall x \\in Z,x is odd \\rightarrow (9k+5) is even.",
+    "grade":10
+  },
+  {
+    "student_id":"none",
+    "response":"\\forall x (9x + 5) is even      For example when x = 1,      9(1) + 5 =14\u00a0      Conclusion: for all values of X, the equation given results in an even number.",
+    "grade":5
+  },
+  {
+    "student_id":"none",
+    "response":"Assume x is an odd integer.      Since x is odd, we can represent it as: \u00a0 \u00a0 x = 2k + 1      Substitute x = 2k + 1 into 9x + 5.      9x + 5 = 9(2k + 1) + 5      9x + 5 = 18k + 9 + 5 = 18k + 14      Now, factor out a 2:      18k + 14 = 2(9k + 7)      This shows that 9x + 5 = 2(9k + 7), which is clearly a multiple of 2.      \\forall x \\in \u2124, (x\u00a0 is odd) \u2192 (9x + 5\u00a0 is even)      This completes the proof. Using the symbols and hints, we have shown that if x is odd, then 9x + 5 is even      \u00a0 \u00a0      \u00a0",
+    "grade":10
+  },
+  {
+    "student_id":"none",
+    "response":"x=2k+1 where k is an integer      9x+5=9(2k+1)+5      9(2k+1)+5=18k+9+5      18k+9+5=18k+14      18k+14+2(9k+7)      2(9k+7) is clearly divisible by 2, so which it is an even integer.      Therefore,9x+5 is even when x is odd.      Thus, we have proven that if x is an odd integer, 9x+5 is even.\u00a0      Therefore the final answer is $\\boxed{2(9k+7)}$",
+    "grade":10
+  },
+  {
+    "student_id":"none",
+    "response":"9x + 5 is an even integer\u00a0      Since x is an odd integer, x = 2k +1, where k is some integer      Substitute 9x + 5 into x = 2k + 1      9x + 5 = 9(2k+1) +5      9(2k+1) + 5 = 18k +9 +5      18k + 9 +5 = 18k +14      Factor out 2:      18k + 14 = 2(9k +7)      let m = 9k +7. Since k is an integer, m is also an integer      So 9x +5 = 2m      \\therefore 9x +5 is an even integer",
+    "grade":10
+  }
+]
